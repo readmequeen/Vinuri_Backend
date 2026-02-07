@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+.env/
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model artifacts (large files)
+artifacts/
+*.pkl
+*.keras
+
+# Data files (if regenerated or sensitive)
+data/
+
+# FastAPI / uvicorn
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
